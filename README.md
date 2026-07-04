@@ -29,19 +29,19 @@ Scripts are organized into specialized directories based on their specific use c
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com
+git clone https://github.com/nav-uue/bash-scripts.git
 cd bash-scripts
 ```
 
 ### 2. Make a Script Executable
 Before running any script, grant it execution permissions:
 ```bash
-chmod +x ./systems/sys-cleanup.sh
+chmod +x ./target_script.sh
 ```
 
 ### 3. Run the Script
 ```bash
-./systems/sys-cleanup.sh
+./target_script.sh
 ```
 
 ---
