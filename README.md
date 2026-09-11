@@ -10,6 +10,7 @@ Scripts are organized into specialized directories based on their specific use c
 .
 ├── docker/          # Install packages, container management, cleanup, and optimization
 ├── firewall/        # Configure firewall rules and restrict port access
+├── video/           # Video processing, format conversion, and media automation
 ```
 
 ---
@@ -22,6 +23,9 @@ Scripts are organized into specialized directories based on their specific use c
 ### 🌐 Firewall (`/firewall`)
 *   `fw-init.sh` — Configure iptables to block all traffic except local network and selected ports.
 *   `no-fw-update.sh` — Allow system updates through firewall rules.
+
+### 🎬 Video (`/video`)
+*   `avi2mp4.sh` — Converting .avi to .mp4 files using FFmpeg.
 
 ---
 
